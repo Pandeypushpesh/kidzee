@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kidzee Hochar, Ranchi | Best Pre School & Play Group</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Welcome to Kidzee Hochar, Ranchi, the best pre-school at Kanke Ring Road. Nurturing Gen Next with modern facilities, playgroup, nursery, and kindergarten programs.">
+  <meta name="keywords" content="Kidzee, Kidzee Hochar, Ranchi Pre School, Play school Ranchi, Best preschool Ranchi, Kanke Ring Road School">
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kidzeePurple: '#9E3795',
+            kidzeeYellow: '#F1C40F',
+            kidzeeBlue: '#1E90FF',
+            kidzeeOrange: '#FF4500',
+            kidzeeGreen: '#2ECC71'
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+            fredoka: ['Fredoka', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .waves {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 60px;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-hide {
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+    }
+    .pulse-glow {
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .8; transform: scale(1.05); }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 scroll-smooth">
+
+  <!-- TOP BAR -->
+  <div class="bg-kidzeePurple text-white py-2 px-4 md:px-8 text-sm flex flex-col md:flex-row justify-between items-center gap-2 z-50 relative">
+    <div class="flex flex-wrap items-center justify-center gap-4 text-center md:text-left">
+      <span class="flex items-center gap-1">
+        <i class="fa-solid fa-location-dot text-kidzeeYellow"></i>
+        Kanke Ring Road, Hochar, Ranchi
+      </span>
+      <span class="h-4 w-px bg-purple-400 hidden md:inline"></span>
+      <span class="flex items-center gap-1">
+        <i class="fa-solid fa-phone text-kidzeeYellow"></i>
+        Mob. +91-9341165820
+      </span>
+      <span class="h-4 w-px bg-purple-400 hidden md:inline"></span>
+      <span class="flex items-center gap-1">
+        <i class="fa-solid fa-envelope text-kidzeeYellow"></i>
+        kidzeehochar@gmail.com
+      </span>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="https://www.facebook.com/share/1EGbzYN72Q/" target="_blank" rel="noopener noreferrer" class="w-7 h-7 rounded-full bg-white/10 hover:bg-kidzeeYellow transition flex items-center justify-center text-xs">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com/kidzeehochar?igsh=MThvYTN3Z213aW5mZw==" target="_blank" rel="noopener noreferrer" class="w-7 h-7 rounded-full bg-white/10 hover:bg-kidzeeYellow transition flex items-center justify-center text-xs">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.youtube.com/channel/UCwbpV5wWYID2fYLJEox36OA" target="_blank" rel="noopener noreferrer" class="w-7 h-7 rounded-full bg-white/10 hover:bg-kidzeeYellow transition flex items-center justify-center text-xs">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+      <button onclick="toggleAdminModal(true)" class="ml-4 bg-kidzeeYellow hover:bg-white text-kidzeePurple font-bold px-3 py-1 rounded-full text-xs transition shadow-md flex items-center gap-1">
+        <i class="fa-solid fa-lock"></i> Director Dashboard
+      </button>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 bg-white/95 backdrop-blur-md shadow-md z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-3 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-kidzeeYellow rounded-full flex items-center justify-center text-kidzeePurple font-fredoka font-bold text-2xl shadow-inner shadow-yellow-600">K</div>
+        <div class="flex flex-col">
+          <span class="font-fredoka font-bold text-lg leading-tight tracking-wide text-kidzeePurple md:text-xl">KIDZEE</span>
+          <span class="text-xs font-semibold text-gray-500 uppercase tracking-widest">Hochar, Ranchi</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-6 font-semibold">
+        <a href="#" class="text-kidzeePurple hover:text-kidzeePurple/80 transition">Home</a>
+        <a href="#about" class="text-gray-600 hover:text-kidzeePurple transition">About Us</a>
+        <a href="#facilities" class="text-gray-600 hover:text-kidzeePurple transition">Facilities</a>
+        
+        <!-- Programs Dropdown -->
+        <div class="relative group">
+          <button class="text-gray-600 hover:text-kidzeePurple flex items-center gap-1 transition focus:outline-none">
+            Programs
+            <i class="fa-solid fa-chevron-down text-xs transition group-hover:rotate-180"></i>
+          </button>
+          <div class="absolute left-0 mt-2 w-48 bg-white border border-gray-100 rounded-xl shadow-xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 z-50">
+            <a href="#programs-tab" onclick="selectProgram('playgroup')" class="block px-4 py-2 text-sm text-gray-700 hover:bg-purple-50 hover:text-kidzeePurple transition">Playgroup</a>
+            <a href="#programs-tab" onclick="selectProgram('nursery')" class="block px-4 py-2 text-sm text-gray-700 hover:bg-purple-50 hover:text-kidzeePurple transition">Nursery</a>
+            <a href="#programs-tab" onclick="selectProgram('jrkg')" class="block px-4 py-2 text-sm text-gray-700 hover:bg-purple-50 hover:text-kidzeePurple transition">Junior KG</a>
+            <a href="#programs-tab" onclick="selectProgram('srkg')" class="block px-4 py-2 text-sm text-gray-700 hover:bg-purple-50 hover:text-kidzeePurple transition">Senior KG</a>
+          </div>
+        </div>
+
+        <a href="#gallery" class="text-gray-600 hover:text-kidzeePurple transition">Gallery</a>
+        <a href="#contact" class="text-gray-600 hover:text-kidzeePurple transition">Contact</a>
+        <a href="#admissions" class="bg-kidzeePurple hover:bg-purple-700 text-white px-5 py-2 rounded-full shadow-lg transition transform hover:-translate-y-0.5">Enroll Now</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button onclick="toggleMobileMenu()" class="lg:hidden text-gray-600 hover:text-kidzeePurple focus:outline-none text-2xl">
+        <i id="menu-icon" class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 shadow-inner px-6 py-4 flex flex-col gap-4 font-semibold text-gray-700">
+      <a href="#" onclick="toggleMobileMenu()" class="hover:text-kidzeePurple transition">Home</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="hover:text-kidzeePurple transition">About Us</a>
+      <a href="#facilities" onclick="toggleMobileMenu()" class="hover:text-kidzeePurple transition">Facilities</a>
+      
+      <div class="flex flex-col gap-2 pl-2 border-l-2 border-kidzeeYellow">
+        <span class="text-xs uppercase text-gray-400 font-bold tracking-widest">Programs</span>
+        <a href="#programs-tab" onclick="selectProgram('playgroup'); toggleMobileMenu()" class="text-sm hover:text-kidzeePurple">Playgroup</a>
+        <a href="#programs-tab" onclick="selectProgram('nursery'); toggleMobileMenu()" class="text-sm hover:text-kidzeePurple">Nursery</a>
+        <a href="#programs-tab" onclick="selectProgram('jrkg'); toggleMobileMenu()" class="text-sm hover:text-kidzeePurple">Junior KG</a>
+        <a href="#programs-tab" onclick="selectProgram('srkg'); toggleMobileMenu()" class="text-sm hover:text-kidzeePurple">Senior KG</a>
+      </div>
+
+      <a href="#gallery" onclick="toggleMobileMenu()" class="hover:text-kidzeePurple transition">Gallery</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="hover:text-kidzeePurple transition">Contact</a>
+      <a href="#admissions" onclick="toggleMobileMenu()" class="bg-kidzeePurple text-white px-4 py-2 rounded-full text-center hover:bg-purple-700 transition">Enroll Now</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="relative bg-gradient-to-br from-purple-100 via-white to-amber-50 pt-12 pb-24 md:pt-20 md:pb-32 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+      <!-- Left Column: Slogans & Monkey -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <span class="inline-block bg-purple-200/60 text-kidzeePurple text-xs font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full border border-purple-300">
+          <i class="fa-solid fa-star text-kidzeeYellow mr-1 animate-spin-slow"></i> Welcome to Kidzee Hochar
+        </span>
+        <h1 class="font-fredoka text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+          Nurturing <span class="text-kidzeePurple">Gen Next</span> & <br>
+          <span class="text-kidzeeYellow underline decoration-wavy decoration-kidzeePurple">India's Widely Present</span> Pre School
+        </h1>
+        <p class="text-base sm:text-lg text-gray-600 max-w-xl mx-auto lg:mx-0">
+          We provide a safe, vibrant, and interactive atmosphere where your little ones learn through creative play, guided discovery, and customized foundation courses.
+        </p>
+
+        <!-- Cute Monkey Display -->
+        <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6">
+          <div class="relative w-48 h-48 md:w-56 md:h-56 bg-gradient-to-tr from-purple-300 to-amber-200 rounded-full flex items-center justify-center shadow-2xl p-2 group hover:scale-105 transition-all duration-300">
+            <img src="/images/monkey.png" alt="Kidzee Monkey Illustration" class="w-full h-full object-contain rounded-full shadow-inner bg-white/40">
+            <!-- Decorative badge -->
+            <div class="absolute -bottom-3 -right-3 bg-kidzeePurple text-white font-fredoka text-xs font-bold px-3 py-2 rounded-xl shadow-lg border-2 border-white rotate-6">
+              Hi, I'm Kidzee! 🐒
+            </div>
+          </div>
+          <div class="text-left space-y-2 max-w-xs">
+            <h4 class="font-fredoka text-lg font-bold text-kidzeePurple">Playful Classrooms</h4>
+            <p class="text-xs text-gray-500">Our smart learning methods boost child motor skills, emotional learning, and general cognitive development.</p>
+            <div class="flex items-center gap-1.5 text-xs text-kidzeeYellow font-bold">
+              <i class="fa-solid fa-circle text-[8px] text-kidzeePurple animate-ping"></i>
+              Admissions Open for 2026-27
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Inquiry Form -->
+      <div id="admissions" class="lg:col-span-5 bg-white border border-gray-100 shadow-2xl rounded-3xl p-6 md:p-8 relative">
+        <!-- Accent decorative corners -->
+        <div class="absolute -top-3 -left-3 w-8 h-8 bg-kidzeeYellow rounded-full -z-10"></div>
+        <div class="absolute -bottom-3 -right-3 w-8 h-8 bg-kidzeePurple rounded-full -z-10"></div>
+
+        <h3 class="font-fredoka text-2xl font-bold text-gray-900 text-center mb-1">Quick Admissions Inquiry</h3>
+        <p class="text-xs text-gray-500 text-center mb-6">Fill the quick form and our admissions desk will call you back.</p>
+
+        <form id="inquiryForm" onsubmit="handleInquirySubmit(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Parent's Name</label>
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400 text-sm">
+                <i class="fa-solid fa-user"></i>
+              </span>
+              <input type="text" id="parentName" required placeholder="John Doe" 
+                class="w-full pl-9 pr-4 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple focus:ring-1 focus:ring-kidzeePurple transition">
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Phone Number</label>
+              <div class="relative">
+                <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400 text-sm">
+                  <i class="fa-solid fa-phone"></i>
+                </span>
+                <input type="tel" id="parentPhone" required placeholder="9341165820"
+                  class="w-full pl-9 pr-4 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple focus:ring-1 focus:ring-kidzeePurple transition">
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Desired Program</label>
+              <select id="desiredProgram" class="w-full px-3 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple focus:ring-1 focus:ring-kidzeePurple transition bg-white">
+                <option value="playgroup">Playgroup</option>
+                <option value="nursery">Nursery</option>
+                <option value="jrkg">Junior KG</option>
+                <option value="srkg">Senior KG</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Email Address</label>
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400 text-sm">
+                <i class="fa-solid fa-envelope"></i>
+              </span>
+              <input type="email" id="parentEmail" required placeholder="example@mail.com"
+                class="w-full pl-9 pr-4 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple focus:ring-1 focus:ring-kidzeePurple transition">
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Additional Message</label>
+            <textarea id="parentMessage" rows="2" placeholder="Tell us about your child..."
+              class="w-full px-4 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple focus:ring-1 focus:ring-kidzeePurple transition"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-kidzeePurple hover:bg-purple-700 text-white font-fredoka font-semibold py-2.5 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
+            Submit Inquiry <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+
+        <!-- Form Success Overlay -->
+        <div id="formSuccess" class="hidden absolute inset-0 bg-white rounded-3xl p-8 flex flex-col justify-center items-center text-center space-y-4 transition-all duration-300">
+          <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center text-green-500 text-3xl">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h4 class="font-fredoka text-xl font-bold text-gray-900">Thank You!</h4>
+          <p class="text-sm text-gray-500">Your inquiry has been successfully received. We will contact you within 24 hours.</p>
+          <button onclick="resetInquiryForm()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold px-4 py-2 rounded-xl text-xs transition">Submit Another Inquiry</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Playful Wave SVG Bottom -->
+    <div class="waves bg-transparent pointer-events-none">
+      <svg class="w-full h-full fill-white" viewBox="0 0 1440 74" preserveAspectRatio="none">
+        <path d="M0,32L120,42.7C240,53,480,75,720,74.7C960,75,1200,53,1320,42.7L1440,32L1440,74L1320,74C1200,74,960,74,720,74C480,74,240,74,120,74L0,74Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Illustration/Grid -->
+        <div class="lg:col-span-5 grid grid-cols-2 gap-4 relative">
+          <div class="space-y-4">
+            <div class="bg-purple-100 p-6 rounded-2xl h-44 flex flex-col justify-end">
+              <h4 class="font-fredoka text-3xl font-bold text-kidzeePurple">15+</h4>
+              <p class="text-xs text-gray-600">Years of Pre-School Excellence</p>
+            </div>
+            <div class="bg-amber-100 p-6 rounded-2xl h-60 flex flex-col justify-end">
+              <h4 class="font-fredoka text-3xl font-bold text-kidzeeYellow">1:10</h4>
+              <p class="text-xs text-gray-600">Teacher to Student Ratio</p>
+            </div>
+          </div>
+          <div class="space-y-4 pt-8">
+            <div class="bg-blue-100 p-6 rounded-2xl h-60 flex flex-col justify-end">
+              <h4 class="font-fredoka text-3xl font-bold text-kidzeeBlue">100%</h4>
+              <p class="text-xs text-gray-600">Safe and Child-Friendly Premises</p>
+            </div>
+            <div class="bg-green-100 p-6 rounded-2xl h-44 flex flex-col justify-end">
+              <h4 class="font-fredoka text-3xl font-bold text-kidzeeGreen">Play</h4>
+              <p class="text-xs text-gray-600">Based Scientific Curriculum</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Description text -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="inline-block bg-amber-100 text-amber-700 text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full">
+            Who We Are
+          </span>
+          <h2 class="font-fredoka text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight">
+            Nurturing young minds through <span class="text-kidzeePurple">Creative Learning</span> & Play
+          </h2>
+          <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+            Kidzee Hochar, Ranchi is India's premium preschool franchise situated in a serene environment of Kanke Ring Road. We are dedicated to providing a high-quality environment that inspires exploration, critical thinking, and a lifelong love of learning. 
+          </p>
+          <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+            Our exclusive child-centric pedagogy, "iLLUME", focuses on the unique milestones of every toddler, letting them discover concepts in science, language, mathematics, and social skills at their own comfortable pace.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-purple-100 text-kidzeePurple flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <div>
+                <h5 class="font-bold text-gray-900 text-sm">Certified Educators</h5>
+                <p class="text-xs text-gray-500">Specially trained in early child development.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-amber-100 text-kidzeeYellow flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <div>
+                <h5 class="font-bold text-gray-900 text-sm">Smart Classrooms</h5>
+                <p class="text-xs text-gray-500">Equipped with child-safe smart visual guides.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITIES SECTION -->
+  <section id="facilities" class="py-16 md:py-24 bg-purple-50">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+        <span class="inline-block bg-purple-200 text-kidzeePurple text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full">
+          Our Facilities
+        </span>
+        <h2 class="font-fredoka text-3xl md:text-4xl font-extrabold text-gray-900">
+          Designed for Your Child's Security & Fun
+        </h2>
+        <p class="text-sm md:text-base text-gray-500">
+          We maintain a strict sanitization protocol, double security checks, and top-tier learning centers.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Facility Card 1 -->
+        <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-purple-100 text-kidzeePurple flex items-center justify-center text-xl mb-4 shadow-sm">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h4 class="font-fredoka text-lg font-bold text-gray-900 mb-2">Safe & Monitored Campus</h4>
+          <p class="text-xs text-gray-500 leading-relaxed">
+            Continuous CCTV monitoring, biometric checks, and gated guards ensure absolute child safety.
+          </p>
+        </div>
+        <!-- Facility Card 2 -->
+        <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-kidzeeYellow flex items-center justify-center text-xl mb-4 shadow-sm">
+            <i class="fa-solid fa-gamepad"></i>
+          </div>
+          <h4 class="font-fredoka text-lg font-bold text-gray-900 mb-2">Modern Activity Room</h4>
+          <p class="text-xs text-gray-500 leading-relaxed">
+            Spacious indoor play units with interactive, eco-friendly wooden toys that boost fine motor skills.
+          </p>
+        </div>
+        <!-- Facility Card 3 -->
+        <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-blue-100 text-kidzeeBlue flex items-center justify-center text-xl mb-4 shadow-sm">
+            <i class="fa-solid fa-chalkboard-user"></i>
+          </div>
+          <h4 class="font-fredoka text-lg font-bold text-gray-900 mb-2">Smart Screen Pedagogy</h4>
+          <p class="text-xs text-gray-500 leading-relaxed">
+            Visual curriculum learning programs that make reading, writing, and phonics incredibly interactive.
+          </p>
+        </div>
+        <!-- Facility Card 4 -->
+        <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-green-100 text-kidzeeGreen flex items-center justify-center text-xl mb-4 shadow-sm">
+            <i class="fa-solid fa-bus"></i>
+          </div>
+          <h4 class="font-fredoka text-lg font-bold text-gray-900 mb-2">GPS-Enabled Transport</h4>
+          <p class="text-xs text-gray-500 leading-relaxed">
+            Secure pick and drop facilities tracking locations in real-time, managed by authorized female attendees.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS SECTION -->
+  <section id="programs-tab" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <span class="inline-block bg-amber-100 text-amber-700 text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full">
+          Academic Programs
+        </span>
+        <h2 class="font-fredoka text-3xl md:text-4xl font-extrabold text-gray-900">
+          Explore Our Specialized Age Group Curriculums
+        </h2>
+        <p class="text-sm text-gray-500">
+          We configure special milestones and focus routes for every learning program.
+        </p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <button onclick="switchProgramTab('playgroup')" id="tab-playgroup" 
+          class="program-tab-btn px-6 py-2.5 rounded-full font-fredoka font-semibold text-sm border-2 border-transparent transition-all shadow-md bg-kidzeePurple text-white">
+          Playgroup (1.5 - 2.5 Years)
+        </button>
+        <button onclick="switchProgramTab('nursery')" id="tab-nursery" 
+          class="program-tab-btn px-6 py-2.5 rounded-full font-fredoka font-semibold text-sm border-2 border-transparent transition-all shadow-md bg-gray-100 text-gray-600 hover:bg-gray-200">
+          Nursery (2.5 - 3.5 Years)
+        </button>
+        <button onclick="switchProgramTab('jrkg')" id="tab-jrkg" 
+          class="program-tab-btn px-6 py-2.5 rounded-full font-fredoka font-semibold text-sm border-2 border-transparent transition-all shadow-md bg-gray-100 text-gray-600 hover:bg-gray-200">
+          Junior KG (3.5 - 4.5 Years)
+        </button>
+        <button onclick="switchProgramTab('srkg')" id="tab-srkg" 
+          class="program-tab-btn px-6 py-2.5 rounded-full font-fredoka font-semibold text-sm border-2 border-transparent transition-all shadow-md bg-gray-100 text-gray-600 hover:bg-gray-200">
+          Senior KG (4.5 - 5.5 Years)
+        </button>
+      </div>
+
+      <!-- Tab Contents -->
+      <div class="bg-gray-50 border border-gray-100 rounded-3xl p-6 md:p-10 shadow-inner">
+        <!-- Playgroup -->
+        <div id="content-playgroup" class="program-content grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block bg-purple-200 text-kidzeePurple text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Phase 1: Exploratory Learning</span>
+            <h3 class="font-fredoka text-2xl font-bold text-gray-900">Playgroup</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Our Playgroup program focuses on the emotional and physical milestones of your child. Through sensory play, storytelling, and musical rhythm, toddlers develop their verbal expression and object identification skills.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeePurple"></i> Sensory integration labs</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeePurple"></i> Motor development tasks</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeePurple"></i> Basic color/shape sorting</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeePurple"></i> Nursery rhymes & expressions</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-5 bg-gradient-to-tr from-purple-100 to-purple-200/50 p-6 rounded-2xl border-2 border-dashed border-purple-300 text-center">
+            <h4 class="font-fredoka text-lg font-bold text-kidzeePurple mb-2">Quick Facts</h4>
+            <div class="space-y-2 text-sm text-gray-700">
+              <p><strong>Age Group:</strong> 1.5 to 2.5 Years</p>
+              <p><strong>Daily Duration:</strong> 2.5 Hours</p>
+              <p><strong>Focus:</strong> Motor Skills & Social Interactions</p>
+            </div>
+            <a href="#admissions" class="mt-4 inline-block bg-kidzeePurple text-white font-semibold text-xs px-4 py-2 rounded-full hover:bg-purple-700 transition shadow-md">Apply for Playgroup</a>
+          </div>
+        </div>
+
+        <!-- Nursery -->
+        <div id="content-nursery" class="program-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block bg-amber-200 text-amber-800 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Phase 2: Active Discoveries</span>
+            <h3 class="font-fredoka text-2xl font-bold text-gray-900">Nursery</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Nursery introduces kids to structural classroom routines. They start writing basic strokes, identifying letters, building pre-math abilities, and sharing play assets with peer students.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeYellow"></i> Pre-writing strokes practice</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeYellow"></i> Basic alphabet identification</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeYellow"></i> Social habits & toilet routine</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeYellow"></i> Art and crafts labs</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-5 bg-gradient-to-tr from-amber-100 to-amber-200/50 p-6 rounded-2xl border-2 border-dashed border-amber-300 text-center">
+            <h4 class="font-fredoka text-lg font-bold text-amber-800 mb-2">Quick Facts</h4>
+            <div class="space-y-2 text-sm text-gray-700">
+              <p><strong>Age Group:</strong> 2.5 to 3.5 Years</p>
+              <p><strong>Daily Duration:</strong> 3 Hours</p>
+              <p><strong>Focus:</strong> Verbal & Written Expression</p>
+            </div>
+            <a href="#admissions" class="mt-4 inline-block bg-kidzeeYellow text-gray-900 font-semibold text-xs px-4 py-2 rounded-full hover:bg-yellow-500 transition shadow-md">Apply for Nursery</a>
+          </div>
+        </div>
+
+        <!-- Junior KG -->
+        <div id="content-jrkg" class="program-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block bg-blue-200 text-blue-800 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Phase 3: Foundations Development</span>
+            <h3 class="font-fredoka text-2xl font-bold text-gray-900">Junior KG</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Junior Kindergarten builds strong phonetic and logic skills. Children learn double letter blends, numeric additions, environmental sciences, and advanced artistic expression.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeBlue"></i> Phonetics & primary reading</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeBlue"></i> Math: Addition and sequencing</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeBlue"></i> EVS & daily nature cycles</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeBlue"></i> Stage presence & public speaking</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-5 bg-gradient-to-tr from-blue-100 to-blue-200/50 p-6 rounded-2xl border-2 border-dashed border-blue-300 text-center">
+            <h4 class="font-fredoka text-lg font-bold text-blue-800 mb-2">Quick Facts</h4>
+            <div class="space-y-2 text-sm text-gray-700">
+              <p><strong>Age Group:</strong> 3.5 to 4.5 Years</p>
+              <p><strong>Daily Duration:</strong> 3.5 Hours</p>
+              <p><strong>Focus:</strong> Primary Math & Phonics Reading</p>
+            </div>
+            <a href="#admissions" class="mt-4 inline-block bg-kidzeeBlue text-white font-semibold text-xs px-4 py-2 rounded-full hover:bg-blue-600 transition shadow-md">Apply for Junior KG</a>
+          </div>
+        </div>
+
+        <!-- Senior KG -->
+        <div id="content-srkg" class="program-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block bg-green-200 text-green-800 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Phase 4: School Readiness</span>
+            <h3 class="font-fredoka text-2xl font-bold text-gray-900">Senior KG</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Senior Kindergarten prepares students for primary school boards. It covers sentence formation, mathematical subtractions, environmental studies, and basic digital operations.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeGreen"></i> Fluent sentence reading/writing</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeGreen"></i> Subtraction & mental math</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeGreen"></i> General science experiments</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-kidzeeGreen"></i> Structured cognitive tests</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-5 bg-gradient-to-tr from-green-100 to-green-200/50 p-6 rounded-2xl border-2 border-dashed border-green-300 text-center">
+            <h4 class="font-fredoka text-lg font-bold text-green-800 mb-2">Quick Facts</h4>
+            <div class="space-y-2 text-sm text-gray-700">
+              <p><strong>Age Group:</strong> 4.5 to 5.5 Years</p>
+              <p><strong>Daily Duration:</strong> 4 Hours</p>
+              <p><strong>Focus:</strong> Reading, Sentences & Basic Logic</p>
+            </div>
+            <a href="#admissions" class="mt-4 inline-block bg-kidzeeGreen text-white font-semibold text-xs px-4 py-2 rounded-full hover:bg-green-600 transition shadow-md">Apply for Senior KG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE SECTION: MAP + 360 PANORAMA -->
+  <section class="py-16 bg-purple-50">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+        <span class="inline-block bg-purple-200 text-kidzeePurple text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full">
+          Virtual Tour & Location
+        </span>
+        <h2 class="font-fredoka text-3xl md:text-4xl font-extrabold text-gray-900">
+          Find Us or Tour Our Smart Interior Instantly
+        </h2>
+        <p class="text-sm text-gray-500">
+          Located right on Kanke Ring Road, Hochar, Ranchi. Use the interactive tools below to explore.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Google Map Column -->
+        <div class="bg-white p-4 rounded-3xl border border-gray-100 shadow-xl flex flex-col h-[480px]">
+          <h4 class="font-fredoka text-lg font-bold text-gray-900 mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-map-location-dot text-kidzeePurple"></i> Map Location
+          </h4>
+          <div class="flex-grow rounded-2xl overflow-hidden border border-gray-100 relative">
+            <iframe 
+              src="https://maps.google.com/maps?q=23.4464657,85.3440167&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              class="absolute inset-0 w-full h-full">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- 360 Virtual View Column -->
+        <div class="bg-white p-4 rounded-3xl border border-gray-100 shadow-xl flex flex-col h-[480px]">
+          <div class="flex justify-between items-center mb-3">
+            <h4 class="font-fredoka text-lg font-bold text-gray-900 flex items-center gap-2">
+              <i class="fa-solid fa-arrows-spin text-kidzeeYellow animate-spin-slow"></i> 360° Classroom View
+            </h4>
+            <span class="text-[10px] bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">
+              Drag to Rotate
+            </span>
+          </div>
+
+          <!-- Canvas container -->
+          <div id="panorama-container" class="flex-grow rounded-2xl overflow-hidden relative bg-gray-900 border border-gray-200 flex items-center justify-center cursor-ew-resize select-none">
+            <canvas id="panoCanvas" class="w-full h-full object-cover"></canvas>
+            
+            <!-- Instructions Overlay -->
+            <div id="panoOverlay" class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center p-6 text-white space-y-3 pointer-events-none transition-all duration-300">
+              <div class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center text-xl animate-bounce">
+                <i class="fa-solid fa-hand-pointer"></i>
+              </div>
+              <p class="font-fredoka font-bold text-sm">Click and Drag Horizontally</p>
+              <p class="text-xs text-gray-300 max-w-xs">Explore the spacious and colorful kid-friendly interior playroom.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLIC GALLERY COMPONENT -->
+  <section id="gallery" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+        <span class="inline-block bg-purple-200 text-kidzeePurple text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full">
+          School Gallery
+        </span>
+        <h2 class="font-fredoka text-3xl md:text-4xl font-extrabold text-gray-900">
+          Glimpses of Joy, Play & Learning
+        </h2>
+        <p class="text-sm text-gray-500">
+          Updated dynamically by our school director. Check out the latest activities.
+        </p>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Gallery cards will load here via AJAX -->
+        <div class="col-span-full py-12 text-center text-gray-400">
+          <i class="fa-solid fa-spinner animate-spin text-3xl text-kidzeePurple mb-2"></i>
+          <p class="text-sm">Loading amazing moments...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-400 pt-16 pb-8 border-t-4 border-kidzeePurple">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+      <div class="space-y-4">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-kidzeeYellow rounded-full flex items-center justify-center text-kidzeePurple font-fredoka font-bold text-lg">K</div>
+          <span class="font-fredoka font-bold text-white text-lg tracking-wide">KIDZEE HOCHAR</span>
+        </div>
+        <p class="text-xs leading-relaxed text-gray-400">
+          India's leading early learning center providing customized pedagogy plans that nurture the unique potential of your children.
+        </p>
+      </div>
+      
+      <div class="space-y-4">
+        <h4 class="font-fredoka font-bold text-white text-sm uppercase tracking-widest border-b border-gray-800 pb-2">Quick Links</h4>
+        <ul class="text-xs space-y-2 grid grid-cols-2 gap-2">
+          <li><a href="#" class="hover:text-kidzeeYellow transition">Home</a></li>
+          <li><a href="#about" class="hover:text-kidzeeYellow transition">About Us</a></li>
+          <li><a href="#facilities" class="hover:text-kidzeeYellow transition">Facilities</a></li>
+          <li><a href="#programs-tab" class="hover:text-kidzeeYellow transition">Programs</a></li>
+          <li><a href="#gallery" class="hover:text-kidzeeYellow transition">Gallery</a></li>
+          <li><a href="#contact" class="hover:text-kidzeeYellow transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4" id="contact">
+        <h4 class="font-fredoka font-bold text-white text-sm uppercase tracking-widest border-b border-gray-800 pb-2">Contact Details</h4>
+        <ul class="text-xs space-y-2 text-gray-400">
+          <li class="flex items-start gap-2">
+            <i class="fa-solid fa-location-dot text-kidzeeYellow shrink-0 mt-0.5"></i>
+            <span>Kanke Ring Road, Hochar, Ranchi, Jharkhand, 834006</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-phone text-kidzeeYellow shrink-0"></i>
+            <span>+91-9341165820</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-envelope text-kidzeeYellow shrink-0"></i>
+            <span>kidzeehochar@gmail.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright & Attributions -->
+    <div class="max-w-7xl mx-auto px-4 md:px-8 border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-center text-gray-500">
+      <p>Copyright &copy; Kidzee Hochar, Ranchi. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a href="https://www.facebook.com/share/1EGbzYN72Q/" target="_blank" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.instagram.com/kidzeehochar?igsh=MThvYTN3Z213aW5mZw==" target="_blank" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.youtube.com/channel/UCwbpV5wWYID2fYLJEox36OA" target="_blank" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+      <p class="font-semibold tracking-wider text-[10px]">
+        DESIGNED & DEVELOPED BY <span class="text-white hover:text-kidzeeYellow transition">PUSHPESH PANDEY</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- SECURE ADMIN DASHBOARD MODAL/DRAWER -->
+  <div id="adminModal" class="fixed inset-0 z-50 invisible opacity-0 transition-all duration-300 flex items-center justify-center p-4">
+    <!-- Backdrop -->
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="toggleAdminModal(false)"></div>
+    
+    <!-- Modal container -->
+    <div class="bg-white w-full max-w-md rounded-3xl overflow-hidden shadow-2xl relative z-10 border border-gray-100 flex flex-col max-h-[90vh]">
+      <!-- Title header -->
+      <div class="bg-kidzeePurple text-white px-6 py-4 flex justify-between items-center">
+        <h3 class="font-fredoka text-lg font-bold flex items-center gap-2">
+          <i class="fa-solid fa-lock text-kidzeeYellow"></i> Director Admin Portal
+        </h3>
+        <button onclick="toggleAdminModal(false)" class="text-white/80 hover:text-white text-xl focus:outline-none">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Auth Form Container -->
+      <div id="adminLoginForm" class="p-6 overflow-y-auto">
+        <h4 class="font-fredoka text-base font-bold text-gray-900 mb-2">Administrative Login</h4>
+        <p class="text-xs text-gray-500 mb-4">Provide valid security credentials to manage the public gallery.</p>
+        
+        <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+          <div id="loginError" class="hidden text-xs bg-red-50 text-red-500 border border-red-200 p-2.5 rounded-lg flex items-center gap-1.5">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span id="loginErrorText">Invalid Credentials.</span>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Director Email</label>
+            <input type="email" id="adminEmail" required placeholder="director@kidzeehochar.com"
+              class="w-full px-3 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple transition">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Security Password</label>
+            <input type="password" id="adminPassword" required placeholder="••••••••"
+              class="w-full px-3 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple transition">
+          </div>
+          <button type="submit" class="w-full bg-kidzeePurple hover:bg-purple-700 text-white font-fredoka font-semibold py-2 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+            Authenticate <i class="fa-solid fa-key"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Admin Upload Dashboard (Shown when Authenticated) -->
+      <div id="adminDashboard" class="hidden flex-grow flex flex-col overflow-hidden">
+        <!-- Tab navigation inside admin -->
+        <div class="px-6 py-3 border-b border-gray-100 flex justify-between items-center bg-gray-50">
+          <span class="text-xs font-bold text-green-600 flex items-center gap-1.5">
+            <i class="fa-solid fa-circle-check animate-pulse"></i> Session Authenticated
+          </span>
+          <button onclick="handleAdminLogout()" class="text-xs text-red-500 hover:text-red-700 font-bold flex items-center gap-1">
+            Logout <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto space-y-4 flex-grow">
+          <h4 class="font-fredoka text-base font-bold text-gray-900">Upload Instant Photo</h4>
+          <p class="text-xs text-gray-500">Add an image binary file and a caption. Instantly sends a confirmation email receipt.</p>
+
+          <form id="uploadForm" onsubmit="handleGalleryUpload(event)" class="space-y-4">
+            <div id="uploadAlert" class="hidden text-xs p-2.5 rounded-lg flex items-center gap-1.5"></div>
+
+            <div>
+              <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Image File (PNG/JPG/WEBP)</label>
+              <div class="relative border-2 border-dashed border-gray-200 rounded-xl p-4 text-center cursor-pointer hover:border-kidzeePurple transition flex flex-col items-center justify-center">
+                <input type="file" id="uploadFile" required accept="image/*" onchange="previewImage(event)"
+                  class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+                <div id="uploadPrompt" class="space-y-2">
+                  <i class="fa-solid fa-cloud-arrow-up text-3xl text-gray-400"></i>
+                  <p class="text-xs text-gray-500">Click or Drag Image Here</p>
+                  <p class="text-[10px] text-gray-400">Max size: 5MB</p>
+                </div>
+                <div id="uploadPreviewContainer" class="hidden w-full h-32 relative rounded-lg overflow-hidden border border-gray-100">
+                  <img id="uploadPreviewImg" src="" alt="Preview" class="w-full h-full object-cover">
+                  <button type="button" onclick="clearImagePreview(event)" class="absolute top-1.5 right-1.5 w-6 h-6 bg-black/60 hover:bg-black text-white rounded-full flex items-center justify-center text-xs">
+                    <i class="fa-solid fa-times"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Caption Text</label>
+              <input type="text" id="uploadCaption" required placeholder="E.g., Painting activity session in Nursery..."
+                class="w-full px-3 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-kidzeePurple transition">
+            </div>
+
+            <button type="submit" id="uploadBtn" class="w-full bg-kidzeePurple hover:bg-purple-700 text-white font-fredoka font-semibold py-2.5 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+              Upload Instantly <i class="fa-solid fa-upload"></i>
+            </button>
+          </form>
+
+          <!-- Manage Photos Section -->
+          <div class="pt-4 border-t border-gray-150">
+            <h5 class="font-fredoka text-sm font-bold text-gray-900 mb-2">Delete Old Photos</h5>
+            <div id="adminPhotoList" class="space-y-3 max-h-48 overflow-y-auto pr-1">
+              <!-- Loaded dynamically -->
+              <p class="text-xs text-gray-400">Loading photos...</p>
+            </div>
+          </div>
+
+          <!-- Manage 360 Panorama Section -->
+          <div class="pt-4 border-t border-gray-150 space-y-3">
+            <h5 class="font-fredoka text-sm font-bold text-gray-900">Manage 360° Scroll Panorama</h5>
+            <p class="text-[10px] text-gray-500">Upload a custom wide panoramic photo to replace the virtual playroom background.</p>
+
+            <form id="panoForm" onsubmit="handlePanoramaUpload(event)" class="space-y-3">
+              <div id="panoAlert" class="hidden text-[10px] p-2 rounded-lg"></div>
+              
+              <div class="flex items-center gap-2">
+                <input type="file" id="panoFile" required accept="image/*" class="text-xs text-gray-600 w-full">
+                <button type="submit" id="panoBtn" class="bg-kidzeePurple hover:bg-purple-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg shrink-0 transition flex items-center gap-1">
+                  <i class="fa-solid fa-cloud-arrow-up"></i> Upload
+                </button>
+              </div>
+            </form>
+
+            <div id="activePanoContainer" class="hidden flex items-center justify-between bg-gray-50 p-2 rounded-xl border border-gray-100">
+              <span class="text-[10px] text-gray-600 font-semibold flex items-center gap-1 truncate">
+                <i class="fa-solid fa-images text-kidzeePurple"></i> Custom Active Panorama
+              </span>
+              <button onclick="handlePanoramaDelete()" class="text-red-500 hover:text-red-700 text-xs font-bold px-2.5 py-1 rounded-lg hover:bg-red-50 transition flex items-center gap-1">
+                <i class="fa-solid fa-trash-can"></i> Reset
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Client-side Javascript application -->
+  <script src="/js/app.js"></script>
+</body>
+</html>
